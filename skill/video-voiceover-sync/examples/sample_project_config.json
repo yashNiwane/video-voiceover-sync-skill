@@ -1,0 +1,72 @@
+{
+  "fps": 30,
+  "canvas": [1920, 1080],
+  "gap_seconds": 0.5,
+  "audio_loudness_lufs": -16,
+  "audio_parts": [
+    "./raw_assets/Part 1.mp3"
+  ],
+  "sources": {
+    "desktop": "./raw_assets/desktop.webm",
+    "phone": "./raw_assets/phone.mp4"
+  },
+  "desktop_layout": {
+    "crop_top": 28,
+    "crop_bottom": 0,
+    "raw_size": [1920, 1148],
+    "left_bg_rgb": [236, 239, 244],
+    "right_bg_rgb": [245, 246, 248]
+  },
+  "phone_layout": {
+    "x": 1222,
+    "y": 42,
+    "width": 460,
+    "height": 996,
+    "corner_radius": 38
+  },
+  "branding": {
+    "app_name": "DemoApp",
+    "opening_tag": "APPLICATION WALKTHROUGH & DEMO",
+    "opening_title": "DemoApp",
+    "opening_subtitle": "Complete Overview & Live Demo",
+    "opening_footer": "Desktop Dashboard  •  Mobile Flow  •  Live Approval",
+    "next_banner_tag": "UP NEXT  •  END-TO-END DEMO",
+    "next_banner_title": "Live Workflow: Mobile Upload & Approval",
+    "end_title": "DemoApp",
+    "end_subtitle": "Complete Overview & Live Demo",
+    "end_pill": "Simple  •  Fast  •  Full Control",
+    "phone_pill": "LIVE DEMO  •  CUSTOMER PHONE",
+    "phone_footer": "DemoApp  •  Customer Web Portal",
+    "pill_center_x": 1160,
+    "pill_center_y": 34,
+    "accent_rgb": [37, 99, 235]
+  },
+  "chapters": [
+    {"key": "ch_dashboard", "label": "1  •  Dashboard Overview"},
+    {"key": "ch_toggle", "label": "2  •  Toggle Feature"}
+  ],
+  "phone_steps": [
+    {
+      "key": "ph_step1",
+      "step": 1,
+      "total_steps": 3,
+      "title": "Scan QR Code",
+      "subtitle": "Customer scans the counter QR code\nusing their mobile camera.",
+      "highlight_option": null,
+      "options": []
+    },
+    {
+      "key": "ph_step2",
+      "step": 2,
+      "total_steps": 3,
+      "title": "Choose Mode",
+      "subtitle": "Select the option that matches\nyour task.",
+      "highlight_option": 0,
+      "options": [
+        ["Standard", "Default document workflow"],
+        ["Double-Sided", "Front and back on one page"],
+        ["Compact", "Condensed multi-column preset"]
+      ]
+    }
+  ]
+}

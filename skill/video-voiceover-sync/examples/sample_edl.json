@@ -1,0 +1,59 @@
+[
+  {
+    "kind": "desktop",
+    "src": "desktop",
+    "ss": 0.0,
+    "src_dur": 3.0,
+    "out_dur": 3.0,
+    "pill": "ch_dashboard",
+    "extra": "opening_title",
+    "hl": [
+      {
+        "name": "ex_card",
+        "boxes": [
+          {"rect": [328, 218, 704, 384], "label": "Key Metric", "pos": "top", "color": [37, 99, 235]}
+        ],
+        "st": 1.0,
+        "et": 2.9
+      }
+    ],
+    "zoom": {"z": 1.18, "cx": 640, "cy": 320, "mode": "in"}
+  },
+  {
+    "kind": "hold_desktop",
+    "src": "desktop",
+    "t_frame": 2.0,
+    "out_dur": 2.0,
+    "pill": "ch_toggle",
+    "hl": [
+      {
+        "name": "ex_toggle",
+        "boxes": [
+          {"rect": [1598, 422, 1876, 476], "label": "Active (ON)", "pos": "left", "color": [16, 185, 129]}
+        ],
+        "st": 0.2,
+        "et": 1.9
+      }
+    ],
+    "zoom": {"z": 1.18, "cx": 640, "cy": 320, "mode": "out"}
+  },
+  {
+    "kind": "phone",
+    "src": "phone",
+    "ss": 0.0,
+    "src_dur": 2.0,
+    "out_dur": 2.0,
+    "bg": "ph_step1"
+  },
+  {
+    "kind": "hold_phone",
+    "src": "phone",
+    "t_frame": 1.5,
+    "out_dur": 1.5,
+    "bg": "ph_step2"
+  },
+  {
+    "kind": "end_card",
+    "out_dur": 2.0
+  }
+]

@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+work/
+dist/
+*.mp4
+*.webm
+*.mov
+*.mkv
+*.mp3
+*.wav
+*.aac
+*.zip
