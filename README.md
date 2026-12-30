@@ -63,10 +63,13 @@ video-voiceover-sync-skill/
 
 ## Installation (for Any Agent)
 
-### Option 1: Download the Skill Zip
-Download `video-voiceover-sync-skill-v1.0.0.zip` from the
-[Releases](../../releases) page and unzip `video-voiceover-sync/` into your
-agent's skills directory.
+### Option 1: Download the Release Zip
+Download the **v1.0.0** archive from
+[GitHub Releases](https://github.com/yashNiwane/video-voiceover-sync-skill/releases/tag/v1.0.0)
+(or directly grab
+[v1.0.0.zip](https://github.com/yashNiwane/video-voiceover-sync-skill/archive/refs/tags/v1.0.0.zip)),
+extract it, and copy `skill/video-voiceover-sync/` into your agent's skills
+directory.
 
 ### Option 2: Clone into Workspace or Global Skills
 ```bash
